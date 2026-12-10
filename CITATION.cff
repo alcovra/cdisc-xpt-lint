@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use cdisc-xpt-lint or cite our CDISC/XPT technical architecture, please cite this repository and technical specification."
+title: "cdisc-xpt-lint: Zero-Dependency SAS V5 .xpt & CDISC Dataset-JSON Linter"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/alcovra/cdisc-xpt-lint"
+url: "https://www.alcovra.com/tools/xpt-compliance-linter"
+authors:
+  - name: "Alcovra Clinical Engineering"
+    website: "https://www.alcovra.com"
+    email: "hello@alcovra.com"
+keywords:
+  - cdisc
+  - dataset-json
+  - sas-xpt
+  - sdtm
+  - adam
+  - clinical-trials
+  - fda
+  - ectd
+preferred-citation:
+  type: report
+  title: "Deterministic Mid-Study Protocol Amendment Dry-Runs, RFC 8785 Schema-Digest Signing, and Dual CDISC Dataset-JSON / SAS V5 XPT Clinical Trial Handover"
+  authors:
+    - name: "Alcovra Clinical Engineering"
+      website: "https://www.alcovra.com"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25051431"
+  url: "https://zenodo.org/records/25051431"
+  publisher:
+    name: "Zenodo"
