@@ -1,0 +1,50 @@
+{
+  "name": "cdisc-xpt-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to inspect SAS V5 .xpt transport files and CDISC Dataset-JSON, and lint 8-byte variable names, 40-byte labels, and 200-byte FDA submission limits.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Alcovra Clinical <hello@alcovra.com> (https://www.alcovra.com)",
+  "homepage": "https://www.alcovra.com/tools/xpt-compliance-linter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alcovra/cdisc-xpt-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alcovra/cdisc-xpt-lint/issues"
+  },
+  "keywords": [
+    "cdisc",
+    "dataset-json",
+    "sas",
+    "xpt",
+    "xport",
+    "clinical-trials",
+    "fda",
+    "ectd",
+    "sdtm",
+    "adam",
+    "edc"
+  ],
+  "bin": {
+    "cdisc-xpt-lint": "./bin/cli.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/linter.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
