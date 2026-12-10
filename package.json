@@ -27,7 +27,7 @@
     "edc"
   ],
   "bin": {
-    "cdisc-xpt-lint": "./bin/cli.mjs"
+    "cdisc-xpt-lint": "bin/cli.mjs"
   },
   "exports": {
     ".": {
