@@ -4,9 +4,11 @@
 
 Zero-dependency Node.js CLI & ES module library for inspecting **SAS V5 `.xpt` transport files** and **CDISC Dataset-JSON (v1.0 / v1.1)** datasets while validating FDA eCTD submission limits.
 
-**Online Zero-Upload Browser Tools & Research Paper (Alcovra Clinical):**
+**Online Zero-Upload Browser Tools, IDE Extensions & Research Paper (Alcovra Clinical):**
 - [SAS V5 .xpt FDA Compliance Linter](https://www.alcovra.com/tools/xpt-compliance-linter)
 - [CDISC Dataset-JSON & .xpt Browser Inspector](https://www.alcovra.com/tools/dataset-inspector)
+- [VS Code Marketplace Extension (`alcovra.cdisc-xpt-lint`)](https://marketplace.visualstudio.com/items?itemName=alcovra.cdisc-xpt-lint)
+- [Open VSX / Posit Positron Extension](https://open-vsx.org/extension/alcovra/cdisc-xpt-lint) ([GitHub](https://github.com/alcovra/vscode-cdisc-xpt-lint))
 - [Technical Deep-Dive: Dataset-JSON vs. SAS V5 XPT](https://www.alcovra.com/blog/cdisc-dataset-json-vs-sas-v5-xpt)
 - [Zenodo Technical Paper (`10.5281/zenodo.25051431`)](https://doi.org/10.5281/zenodo.25051431)
 
